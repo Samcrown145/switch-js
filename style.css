@@ -1,0 +1,38 @@
+/* Standard Light Mode */
+body {
+    background-color: #f0f0f0;
+    color: #222;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    transition: background 0.4s, color 0.4s;
+}
+
+.container {
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: 2px solid #222;
+    background: white;
+    font-weight: bold;
+    border-radius: 9px;
+}
+
+/* THE DARK THEME STICKER */
+/* When JS adds this class to the body, these styles win */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+body.dark-mode button {
+    background-color: #333;
+    color: white;
+    border-color: #555;
+}
